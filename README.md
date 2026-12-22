@@ -73,3 +73,9 @@ module_files=13, sources=37, official_sources=32, collections=30.
 Cut from branch `agent/declassified-government-records-department` of
 `sisodias/great-library-of-siso`. Registered as a Work in the Great Library with
 a `source_repository` locator.
+
+<!-- siso-os:ask -->
+---
+
+Want this set up for your business? [Talk to us](https://www.sisolabs.space/book-demo/?for=software&from=siso-declassified-records)
+<!-- /siso-os:ask -->
