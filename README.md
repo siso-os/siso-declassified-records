@@ -23,6 +23,23 @@
 Research department for declassified government records. Split out of the Great
 Library of SISO on 2026-08-07 with history preserved.
 
+<!-- siso-bigger:start siso-declassified-records. Written by bigger.py from bigger.json in SISO's platform repo. Edit it there, not here. -->
+## The bigger picture
+
+<a href="https://www.sisolabs.space/ecosystem/zoom/#siso-declassified-records"><picture><source media="(max-width: 600px)" srcset="https://www.sisolabs.space/ecosystem/zoom/siso-declassified-records-phone.svg"><img src="https://www.sisolabs.space/ecosystem/zoom/siso-declassified-records.svg" width="820" alt="A slow zoom out from Declassified Records, to the part of SISO it belongs to, to all seven parts, to every kind of business."></picture></a>
+
+Agents are going to run a lot of the world's businesses. They'll need software that's right, tools they can trust, and somewhere to look things up. We build those parts, in the open where we can, and each one makes the others better. The aim: any business says how it works, and gets a system of its own.
+
+| | Declassified Records |
+|---|---|
+| **Where it fits** | One of two tools in the Great Library, which finds what already exists. |
+| **Today** | A way to read released government records that keeps four things apart: what the paper says, how it got out, what its author claims, and what we conclude. |
+| **At 100 times the size** | Every archive that has been opened, in every country, searchable and tied to its source. |
+| **The impossible job** | No public record stays buried, and no claim gets to pass as proof. |
+
+The last two rows are where we're heading, not what it does yet. [See how all the parts fit together](https://www.sisolabs.space/ecosystem/).
+<!-- siso-bigger:end -->
+
 ## The four-truth model
 
 Every record is held at four separable levels:
